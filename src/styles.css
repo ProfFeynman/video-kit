@@ -1,0 +1,18 @@
+/* Tailwind v4 for any video that wants utility classes (cards, UI). The dust
+   films style with plain inline styles; both work. */
+@import "tailwindcss";
+
+/* Let Tailwind see class names used in this repo. */
+@source "./";
+
+@theme {
+  --font-sans: "Geist Sans", system-ui, sans-serif;
+  --font-mono: "Geist Mono", monospace;
+  --font-serif: "Source Serif 4", serif;
+
+  /* The dust world's palette: ink on black, one warm colour. */
+  --color-ink: #f4f6fa;
+  --color-quiet: #8b929c;
+  --color-ice: #c8dcff;
+  --color-ember: #ffb070;
+}

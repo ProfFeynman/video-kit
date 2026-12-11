@@ -1,0 +1,251 @@
+{
+  "voice": "river",
+  "model": "eleven_v4",
+  "lines": [
+    {
+      "id": "dust",
+      "text": "Every film here starts as dust.",
+      "model": "eleven_v4",
+      "voice": "river",
+      "file": "first-film/vo/river/dust.mp3",
+      "words": [
+        {
+          "text": "Every",
+          "start": 0,
+          "end": 0.32
+        },
+        {
+          "text": "film",
+          "start": 0.4,
+          "end": 0.64
+        },
+        {
+          "text": "here",
+          "start": 0.72,
+          "end": 0.96
+        },
+        {
+          "text": "starts",
+          "start": 1.2,
+          "end": 1.6
+        },
+        {
+          "text": "as",
+          "start": 1.68,
+          "end": 1.84
+        },
+        {
+          "text": "dust",
+          "start": 1.92,
+          "end": 2.4
+        }
+      ],
+      "end": 2.4
+    },
+    {
+      "id": "voice",
+      "text": "You write a line, and a voice reads it.",
+      "model": "eleven_v4",
+      "voice": "river",
+      "file": "first-film/vo/river/voice.mp3",
+      "words": [
+        {
+          "text": "You",
+          "start": 0,
+          "end": 0.16
+        },
+        {
+          "text": "write",
+          "start": 0.24,
+          "end": 0.4
+        },
+        {
+          "text": "a",
+          "start": 0.427,
+          "end": 0.453
+        },
+        {
+          "text": "line",
+          "start": 0.48,
+          "end": 0.88
+        },
+        {
+          "text": "and",
+          "start": 1.24,
+          "end": 1.36
+        },
+        {
+          "text": "a",
+          "start": 1.44,
+          "end": 1.48
+        },
+        {
+          "text": "voice",
+          "start": 1.52,
+          "end": 1.84
+        },
+        {
+          "text": "reads",
+          "start": 1.92,
+          "end": 2.08
+        },
+        {
+          "text": "it",
+          "start": 2.16,
+          "end": 2.32
+        }
+      ],
+      "end": 2.32
+    },
+    {
+      "id": "word",
+      "text": "Each word has its own moment, so the picture can move right on it.",
+      "model": "eleven_v4",
+      "voice": "river",
+      "file": "first-film/vo/river/word.mp3",
+      "words": [
+        {
+          "text": "Each",
+          "start": 0,
+          "end": 0.32
+        },
+        {
+          "text": "word",
+          "start": 0.48,
+          "end": 0.64
+        },
+        {
+          "text": "has",
+          "start": 0.72,
+          "end": 0.8
+        },
+        {
+          "text": "its",
+          "start": 0.92,
+          "end": 1.04
+        },
+        {
+          "text": "own",
+          "start": 1.12,
+          "end": 1.28
+        },
+        {
+          "text": "moment",
+          "start": 1.36,
+          "end": 1.76
+        },
+        {
+          "text": "so",
+          "start": 2.16,
+          "end": 2.24
+        },
+        {
+          "text": "the",
+          "start": 2.32,
+          "end": 2.4
+        },
+        {
+          "text": "picture",
+          "start": 2.6,
+          "end": 2.8
+        },
+        {
+          "text": "can",
+          "start": 2.88,
+          "end": 3.04
+        },
+        {
+          "text": "move",
+          "start": 3.12,
+          "end": 3.36
+        },
+        {
+          "text": "right",
+          "start": 3.44,
+          "end": 3.6
+        },
+        {
+          "text": "on",
+          "start": 3.68,
+          "end": 3.76
+        },
+        {
+          "text": "it",
+          "start": 3.84,
+          "end": 4
+        }
+      ],
+      "end": 4
+    },
+    {
+      "id": "change",
+      "text": "Change the line, and the cuts follow.",
+      "model": "eleven_v4",
+      "voice": "river",
+      "file": "first-film/vo/river/change.mp3",
+      "words": [
+        {
+          "text": "Change",
+          "start": 0,
+          "end": 0.32
+        },
+        {
+          "text": "the",
+          "start": 0.4,
+          "end": 0.48
+        },
+        {
+          "text": "line",
+          "start": 0.56,
+          "end": 0.88
+        },
+        {
+          "text": "and",
+          "start": 1.16,
+          "end": 1.2
+        },
+        {
+          "text": "the",
+          "start": 1.28,
+          "end": 1.32
+        },
+        {
+          "text": "cuts",
+          "start": 1.36,
+          "end": 1.6
+        },
+        {
+          "text": "follow",
+          "start": 1.68,
+          "end": 2
+        }
+      ],
+      "end": 2
+    },
+    {
+      "id": "yours",
+      "text": "Now make yours.",
+      "model": "eleven_v4",
+      "voice": "river",
+      "file": "first-film/vo/river/yours.mp3",
+      "words": [
+        {
+          "text": "Now",
+          "start": 0,
+          "end": 0.24
+        },
+        {
+          "text": "make",
+          "start": 0.32,
+          "end": 0.56
+        },
+        {
+          "text": "yours",
+          "start": 0.64,
+          "end": 1.12
+        }
+      ],
+      "end": 1.12
+    }
+  ]
+}
